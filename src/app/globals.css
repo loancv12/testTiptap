@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
 * {
   box-sizing: border-box;
   padding: 0;
@@ -14,7 +13,6 @@ body {
   max-width: 100vw;
   overflow-x: hidden;
 }
-
 
 .header button {
   padding: 8px 16px;
